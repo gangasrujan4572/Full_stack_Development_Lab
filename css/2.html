@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Box Model</title>
+
+<style>
+body{
+    background-color:#f4f7fa;
+    font-family:Arial;
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+    color:navy;
+}
+
+h2{
+    color:blue;
+}
+
+.box{
+    width:200px;
+    height:120px;
+    padding:15px;
+    margin:10px;
+    border:3px solid blue;
+    border-radius:10px;
+    background-color:white;
+    text-align:center;
+}
+
+.block{
+    display:block;
+    border:2px solid red;
+    background-color:lightyellow;
+    padding:10px;
+    margin:5px;
+}
+
+.inline{
+    display:inline;
+    border:2px solid green;
+    background-color:lightgreen;
+    padding:10px;
+}
+
+.inlineblock{
+    display:inline-block;
+    width:150px;
+    height:100px;
+    border:2px solid blue;
+    background-color:lightblue;
+    padding:10px;
+    margin:5px;
+}
+
+.content{
+    box-sizing:content-box;
+    width:200px;
+    padding:20px;
+    border:5px solid red;
+    background-color:lightpink;
+    margin:10px;
+}
+
+.border{
+    box-sizing:border-box;
+    width:200px;
+    padding:20px;
+    border:5px solid green;
+    background-color:lightgreen;
+    margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>CSS Box Model and Layout</h1>
+
+<hr>
+
+<h2>1. Three Div Elements</h2>
+
+<div class="box">
+    <h3>Box 1</h3>
+    <p>HTML</p>
+</div>
+
+<div class="box">
+    <h3>Box 2</h3>
+    <p>CSS</p>
+</div>
+
+<div class="box">
+    <h3>Box 3</h3>
+    <p>JavaScript</p>
+</div>
+
+<hr>
+
+<h2>2. Display: Block</h2>
+
+<div class="block">Block 1</div>
+<div class="block">Block 2</div>
+
+<h2>3. Display: Inline</h2>
+
+<div class="inline">Inline 1</div>
+<div class="inline">Inline 2</div>
+<div class="inline">Inline 3</div>
+
+<h2>4. Display: Inline-Block</h2>
+
+<div class="inlineblock">Item 1</div>
+<div class="inlineblock">Item 2</div>
+<div class="inlineblock">Item 3</div>
+
+<hr>
+
+<h2>5. Box Sizing: Content-Box</h2>
+
+<div class="content">
+    Content Box
+</div>
+
+<h2>Box Sizing: Border-Box</h2>
+
+<div class="border">
+    Border Box
+</div>
+
+</body>
+</html>

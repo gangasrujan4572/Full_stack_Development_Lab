@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS selectors and basic styling</title>
+        <style>
+            p{color:red;font-size:14px;}
+            #mydiv{background:lightcoral;border:2px;}
+            .list{color:grey}
+            a[href*="https"]{color:blue}
+            a:hover{color:red;text-decoration:underline}
+            p::first-letter{color:aquamarine}
+            ul li:nth-child(even){background-color: antiquewhite;}
+            h2::before{content:'*';color:orange}
+            body{background:lightpink;}
+        </style>
+    </head>
+    <body>
+        <h1>Types of Cars</h1>
+        <h2>1.Hatchback</h2>
+        <p>These are the small cars that are comy to ride in cities and for a small families</p>
+        <br>
+        <h2>2.SUV</h2>
+        <p>These are the big vehicles having a capable of offroad rides</p>
+
+        <br>
+        <ul>
+            <li class="list">Hatchback</li>
+            <li class="list">SUV</li>
+            <li class="list">MUV</li>
+            <li class="list">Copupe</li>
+            <li class="list">Sedan</li>
+        </ul>
+        <br>
+
+        <h1>Using DIV's</h1>
+        <div id="mydiv">
+            <h2>in the div</h2>
+            <p>div can be used the codes to be divided into blocks</p>
+        </div>
+        <br>
+
+        <a href=""https://www.google.com>Visit Google</a>
+        <a href="https://www.wikipedia.org">Visit wikipedia</a>
+        <br>
+
+
+    </body>
+</html>
